@@ -1,0 +1,21 @@
+{
+  "name": "web700-assignment4",
+  "version": "1.0.0",
+  "description": "WEB700 Assignment 4 - theme and lego sets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "env": "^0.0.2",
+    "express": "^4.21.2",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
